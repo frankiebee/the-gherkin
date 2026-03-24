@@ -1,0 +1,22 @@
+{
+  "name": "the-gherkin",
+  "version": "0.0.1",
+  "description": "the gherkin website for the egherdozen family",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frankiebee/the-gherkin.git"
+  },
+  "keywords": [
+    "blog"
+  ],
+  "author": "frankiebee",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/frankiebee/the-gherkin/issues"
+  },
+  "homepage": "https://github.com/frankiebee/the-gherkin#readme"
+}
